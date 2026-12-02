@@ -1,0 +1,6 @@
+{
+  "name": "ApkPacker",
+  "description": "Convert ZIP archives and HTML5 web bundles into aligned, cryptographically signed Android APK packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
